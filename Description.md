@@ -1,4 +1,4 @@
- is an interactive program that allows you to:
+**NeuroLine** is an interactive program that allows you to:
 
 Create and edit a set of points:
 Add new points: Right-click anywhere on the graph to add a new point.
